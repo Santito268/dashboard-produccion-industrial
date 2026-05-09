@@ -1,0 +1,9 @@
+fecha,linea,turno,unidades_producidas,unidades_defectuosas,tiempo_operacion_min
+2026-05-01,Linea A,Mañana,500,10,480
+2026-05-01,Linea A,Tarde,450,15,480
+2026-05-01,Linea B,Mañana,600,30,480
+2026-05-01,Linea B,Tarde,580,25,480
+2026-05-02,Linea A,Mañana,520,8,480
+2026-05-02,Linea A,Tarde,440,12,480
+2026-05-02,Linea B,Mañana,610,35,480
+2026-05-02,Linea B,Tarde,590,20,480
